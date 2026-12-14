@@ -167,4 +167,4 @@ if name:
             st.write("AI: I Am Here For You " + name + ". 💖")
 
     st.markdown("---")
-    st.markdown("<p style='text-align:center;background:#FF2D78;color:white;padding:15px;border-radius:20px;'><b>🛡️ GUARDIAN AI 💖</b><br>Made with Python by Tanya ✨</p>", unsafe_allow_html=True)
+    st.markdown("<p style='text-align:center;background:#FF2D78;color:white;padding:15px;border-radius:20px;'><b>🛡️ GUARDIAN AI 💖</b><br>Made with Python by Taniya ✨</p>", unsafe_allow_html=True)
