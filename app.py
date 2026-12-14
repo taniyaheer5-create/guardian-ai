@@ -5,7 +5,7 @@ st.set_page_config(page_title="GuardianAI - Women Safety", page_icon="🛡️")
 
 st.title("🛡️ GuardianAI")
 st.write("Women Safety App - Made By Taniya")
-st.write("Batala, Punjab")
+st.write("Batala, ")
 
 st.header("Apni Location Chuno")
 
