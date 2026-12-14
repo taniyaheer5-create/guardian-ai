@@ -65,7 +65,7 @@ col1, col2 = st.columns(2)
         if st.button("📊 ML Safety Score"):
             hour = datetime.now().hour
             if hour >= 6 and hour <= 18:
-                score = 95
+              score = 95
             else:
                 score = 55
             st.metric("Safety Score", score)
